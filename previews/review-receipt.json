@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.008500000461935997,
+      0.014600000344216824,
+      0.0284000001847744
+    ],
+    "bounds_min": [
+      -0.008500000461935997,
+      -9.999999747378752e-05,
+      -0.027400000020861626
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.08488523960113525,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.007250000257045031,
+      0.0005000000819563866
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 1,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.08488523960113525,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 8960,
+    "vertex_count": 4560,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 145280,
+    "path": "\\\\?\\C:\\github\\eco-intent\\austrolestes-annulosus\\dist\\austrolestes-annulosus.10d",
+    "sha256": "343983e9e247a811f710e1c2eb55c4145b23ccca256f3f81c2d30c864b525013"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 126772,
+      "camera_distance_applied": 0.08488523960113525,
+      "camera_distance_requested": 0.08488523960113525,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.007250000257045031,
+        0.0005000000819563866
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "a901a21e380a1200f8542dd09350c682ef0b4e3a1516aaa8b18ebacf879413fc",
+      "width": 2048
+    },
+    {
+      "bytes": 119610,
+      "camera_distance_applied": 0.08488523960113525,
+      "camera_distance_requested": 0.08488523960113525,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.007250000257045031,
+        0.0005000000819563866
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "44d04c7164df176d22df2fb19bff80457657150c61e97419e09b266fe14ea3bc",
+      "width": 2048
+    },
+    {
+      "bytes": 125891,
+      "camera_distance_applied": 0.08488523960113525,
+      "camera_distance_requested": 0.08488523960113525,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.007250000257045031,
+        0.0005000000819563866
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "3b1ff92c281f6b2f6de7078cb9d23799680f55dcdb9be95f631d18ec36a6b40d",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-18",
+  "slug": "austrolestes-annulosus",
+  "inspected_by_generator": false
+}
