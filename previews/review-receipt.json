@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 145280,
-    "path": "\\\\?\\C:\\github\\eco-intent\\austrolestes-annulosus\\dist\\austrolestes-annulosus.10d",
+    "path": "\\/?/<workspace>/eco-intent/austrolestes-annulosus/dist/austrolestes-annulosus.10d",
     "sha256": "343983e9e247a811f710e1c2eb55c4145b23ccca256f3f81c2d30c864b525013"
   },
   "textures": {

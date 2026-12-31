@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/austrolestes-annulosus",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/austrolestes-annulosus",
   "slug": "austrolestes-annulosus",
   "title": "Austrolestes annulosus (Blue Ringtail)",
   "source_repo": "eco-intent",
