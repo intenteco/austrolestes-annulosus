@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1347264,
-    "path": "\\\\?\\C:\\github\\eco-intent\\austrolestes-annulosus\\dist\\austrolestes-annulosus-pbr.10d",
+    "path": "austrolestes-annulosus/dist/austrolestes-annulosus-pbr.10d",
     "sha256": "24f58fe5479d1f376f000dbae3e9fea0d1283bd51995089518ea5c0e60bf1d92"
   },
   "textures": {
     "asset_key": "outputs/austrolestes-annulosus-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\austrolestes-annulosus\\dist\\austrolestes-annulosus.hmc",
+    "hmc_path": "austrolestes-annulosus/dist/austrolestes-annulosus.hmc",
     "hmc_sha256": "b1209c716f7eb5a7b1e82b63dbfa9ec701d4c8d7dbbca0550be5d86c8a9dbe9b",
     "requested": 0,
     "resident": 0
